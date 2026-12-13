@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcial 3 de Algoritmos: presentaciones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f131c);--panel:light-dark(#fff,#171d2a);--ink:light-dark(#141a26,#e8ecf4);--mute:light-dark(#5b6579,#9aa3b2);--line:light-dark(#dfe3ec,#2a3242);--acc:light-dark(#2f5bea,#7fa2ff)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:56px 22px}
+h1{font-size:clamp(30px,5vw,44px);font-weight:800;margin:0 0 10px;letter-spacing:-.02em}
+p.lead{color:var(--mute);font-size:17px;margin:0 0 34px;line-height:1.5}
+a.card{display:flex;gap:18px;align-items:center;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:14px;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:var(--acc);transform:translateY(-2px)}
+.n{font-weight:800;font-size:26px;color:var(--acc);min-width:34px}
+h2{margin:0 0 4px;font-size:19px}.d{color:var(--mute);font-size:15px;line-height:1.45}
+footer{color:var(--mute);font-size:14px;margin-top:30px;line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+<h1>Parcial 3 de Algoritmos</h1>
+<p class="lead">Repaso desde programación dinámica hasta caminos mínimos. Cada presentación tiene teoría corta, ejemplos paso a paso y ejercicios con respuesta.</p>
+<a class="card" href="programacion-dinamica.html"><span class="n">1</span><div><h2>Programación dinámica</h2><div class="d">Corte de varilla, cadena de matrices, LCS y árbol binario de búsqueda óptimo.</div></div></a>
+<a class="card" href="grafos-basicos.html"><span class="n">2</span><div><h2>Grafos básicos</h2><div class="d">Representación, BFS, DFS y tipos de arista, orden topológico y componentes fuertemente conexas.</div></div></a>
+<a class="card" href="arbol-expansion-minima.html"><span class="n">3</span><div><h2>Árbol de expansión mínima</h2><div class="d">Propiedad del corte, Kruskal y Prim.</div></div></a>
+<a class="card" href="caminos-minimos.html"><span class="n">4</span><div><h2>Caminos mínimos</h2><div class="d">Relajación, Bellman-Ford, DAG, Dijkstra, Floyd-Warshall y Johnson.</div></div></a>
+<footer>Controles dentro de cada presentación: ← → cambian de diapositiva, ↑ ↓ avanzan los pasos, T cambia el tema claro u oscuro.</footer>
+</main>
+</body>
+</html>
